@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Building+Smart+AI+Applications;Open+Source+Enthusiast;Creative+Technologist" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=2800&pause=1200&color=6366F1&center=true&vCenter=true&width=720&height=46&lines=Software+Developer;AI+%26+ML+Engineer;Full+Stack+Developer;Building+Smart+AI+Applications;Open+Source+Enthusiast;Creative+Technologist" alt="Typing SVG" />
 </p>
 
 <h3 align="center">
-AI & ML Engineer • Full Stack Developer • Creative Technologist
+  Software Developer &nbsp;&middot;&nbsp; AI &amp; ML Engineer &nbsp;&middot;&nbsp; Full Stack Developer &nbsp;&middot;&nbsp; Creative Technologist
 </h3>
 
 <p align="center">
-Building intelligent and impactful web applications 🚀
+  <em>Building intelligent, scalable software across AI, ML, and modern web systems.</em>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sanchi1905&label=Profile%20Views&color=8A2BE2&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=sanchi1905&label=Profile+Views&color=6366F1&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
