@@ -1,3 +1,21 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Building+Smart+AI+Applications;Open+Source+Enthusiast;Creative+Technologist" />
+</p>
+
+<h3 align="center">
+AI & ML Engineer • Full Stack Developer • Creative Technologist
+</h3>
+
+<p align="center">
+Building intelligent and impactful web applications 🚀
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sanchi1905&label=Profile%20Views&color=8A2BE2&style=flat" />
+</p>
+
+---
+
 # 🌟 About Me
 
 - 💼 Currently working as a **Software Developer @ Vinayan India Consulting and Services Pvt. Ltd. (Delhi)**, focusing on 4D radar traffic systems, speed-to-video alignment, and ANPR technologies.
